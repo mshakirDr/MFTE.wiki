@@ -5,6 +5,8 @@ The composite tags have been added to facilitate the gradual process of feature 
 Composite tags that are specifically based on Biber (2006) are – like their individual siblings – counted based on simple tags. For example, `WhVSTNCall` like its individual siblings `WhVATT`, `WhVFCT`, `WhVLIK`, `WhVCOM` is a subset of WHSC. So you do not want to combine `WHSC` and `WhVSTNCall` in the same factor or principal component analysis. To avoid overlap use `WHSCother` instead of `WHSC` whenever you are using the semantic subclasses.
 
 ### References
+Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (1999). _Longman Grammar of Spoken and Written English_. Longman Publications Group.
+
 Biber, D. (2006). _University language: A corpus-based study of spoken and written registers_. Benjamins.
 
 Egbert, J., & Staples, S. (2019). Doing multidimensional analysis in SPSS, SAS and R. In T. Berber-Sardinha & M. V. Pinto (Eds.), _Multidimensional analysis research methods and current Issues_ (pp. 125--144). Bloomsbury.
