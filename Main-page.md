@@ -1,1 +1,0 @@
-Here you will find a list of documents explaining various aspects of MFTE Python.
