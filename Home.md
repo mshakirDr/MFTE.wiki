@@ -1,1 +1,1 @@
-Welcome to the MFTE wiki!
+Here you will find links to pages explaining various aspects of MFTE Python.
